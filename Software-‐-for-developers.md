@@ -2,10 +2,11 @@
 - Board: [ESP32-S3](https://www.espressif.com/en/products/socs/esp32-s3)
 - Framework: [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/index.html)
 - UI Editor: [Squareline Studio](https://squareline.io/)
-- Libraries & functions
+- Libraries & components
   - [LVGL](https://lvgl.io/)
   - [BLE HID](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/bluetooth/esp_hidd.html)
   - [I2S Audio](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/i2s.html)
+  - [USB HID](https://docs.tinyusb.org/en/latest/)
 - Programming languages & build tools
   - [C](https://en.wikipedia.org/wiki/C_(programming_language))
   - [Python](https://www.python.org/)
