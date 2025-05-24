@@ -2,5 +2,5 @@ We want to thank all of you for your feedback and support. We try to keep up wit
 
 Special thanks to our donators:
 
-* Hellsson96
 * Bratster
+* Hellsson96
