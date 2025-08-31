@@ -4,6 +4,7 @@ Special thanks to our donators:
 
 * **Bratster**
 * **Hellsson96**
+* **Someone**
 
 ### Donation
 If you enjoy the project and want to support our private work feel free to make a small donation.
