@@ -1,7 +1,7 @@
 - IDE: [VSCode](https://code.visualstudio.com/) + [PlatformIO](https://platformio.org/)
 - Board: [ESP32-S3](https://www.espressif.com/en/products/socs/esp32-s3)
-- Framework: [ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/index.html)
-- UI Editor: [EEZ Studio](https://www.envox.eu/studio/studio-introduction/)
+- Framework: [ESP-IDF v5.3.1](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/index.html)
+- UI Editor: [EEZ Studio v0.24.0](https://www.envox.eu/studio/studio-introduction/)
 - Libraries & components
   - [LVGL](https://lvgl.io/)
   - [BLE HID](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/bluetooth/esp_hidd.html)
