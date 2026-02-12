@@ -9,5 +9,5 @@
   - [USB HID](https://docs.tinyusb.org/en/latest/)
 - Programming languages & build tools
   - [C](https://en.wikipedia.org/wiki/C_(programming_language))
-  - [Python](https://www.python.org/)
   - [CMake](https://cmake.org/)
+  - [Python](https://www.python.org/)
