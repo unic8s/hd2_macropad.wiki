@@ -7,7 +7,7 @@ Special thanks to our donators:
 * **Someone**
 * **TheOrionGuy**
 * **Evan**
-* **mrcpassera-spec*
+* **mrcpassera-spec**
 
 ### Donation
 If you enjoy the project and want to support our private work feel free to make a small donation.
