@@ -5,7 +5,7 @@ We try to keep our information updated and provide detailed instructions to all 
 ## Prerequesites
 
 - The specific device [JC3248W535](https://s.click.aliexpress.com/e/_DneMCLR)
-  - [@wokka1](https://github.com/wokka1) maintains a fork which supports a [device with a 7" display from Elecrow](https://github.com/wokka1/hd2_macropad)
+  - [@wokka1](https://github.com/wokka1) maintains a fork which supports a device with a [7" display from Elecrow](https://github.com/wokka1/hd2_macropad)
 - USB-C data cable to communicate with a PC for flashing the firmware once. After successful operation the device will connect only via Bluetooth or USB.
 - Normal users
   - Web browser ([Google Chrome](https://www.google.com/intl/en_us/chrome/) or [Microsoft Edge](https://www.microsoft.com/en-us/edge/)) for uploading the firmware to the device
